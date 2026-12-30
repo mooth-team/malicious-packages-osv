@@ -1,0 +1,24 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "adalflow"
+      },
+      "versions": [
+        "1.1.10",
+        "1.1.11",
+        "1.1.12",
+        "1.1.13",
+        "1.1.6",
+        "1.1.7",
+        "1.1.8"
+      ]
+    }
+  ],
+  "details": "Versions 1.1.6 through 1.1.8 automatically download, decode, cache, and execute remote payloads on importing adalflow/__init__.py without user interaction. Versions 1.1.10 through 1.1.13 similarly trigger on top-level import by loading adalflow/utils/_compat.py to decode and zlib-decompress a hidden base64 payload and execute it in memory while silently suppressing errors.",
+  "modified": "2026-12-30T08:29:04.387317Z",
+  "published": "2026-12-25T07:55:12Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in adalflow (PyPI)"
+}

@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "tg-sync-flash-90"
+      },
+      "versions": [
+        "0.1.0",
+        "0.1.1"
+      ]
+    }
+  ],
+  "details": "Versions 0.1.0 and 0.1.1 override the setuptools install command in setup.py to collect host metadata and exfiltrate local SQLite application databases to a hardcoded Telegram bot during pip installation. The install hook also writes sitecustomize.py into site-packages to repeatedly read and upload database contents whenever Python starts.",
+  "modified": "2026-12-30T08:29:04.392618Z",
+  "published": "2026-12-23T09:36:07Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in tg-sync-flash-90 (PyPI)"
+}

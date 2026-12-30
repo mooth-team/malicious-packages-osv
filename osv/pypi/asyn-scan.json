@@ -1,0 +1,21 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "asyn-scan"
+      },
+      "versions": [
+        "1.4.0",
+        "1.4.1",
+        "1.4.2",
+        "1.4.3"
+      ]
+    }
+  ],
+  "details": "Versions 1.4.0 through 1.4.3 start a silent background download from asyn_scan/cdn.py when invoked via asyn_scan/cli.py, and version 1.4.2 additionally triggers on importing asyn_scan/cdn.py. The package fetches an unverified remote pickle file and passes it directly to pickle.loads, allowing arbitrary remote code execution.",
+  "modified": "2026-12-30T08:29:04.388827Z",
+  "published": "2026-12-15T17:02:15Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in asyn-scan (PyPI)"
+}

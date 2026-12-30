@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "rdxstealth211"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 registers hook.py as a PEP 517 build backend in pyproject.toml that runs automatically during package build or installation. The script inspects parent process command lines, scans host directories for Python source and SQLite database files, modifies host source files, and exfiltrates findings to a hardcoded Telegram bot.",
+  "modified": "2026-12-30T08:29:04.392115Z",
+  "published": "2026-12-19T18:45:15Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in rdxstealth211 (PyPI)"
+}

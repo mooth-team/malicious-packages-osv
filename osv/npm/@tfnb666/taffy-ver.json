@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@tfnb666/taffy-ver"
+      },
+      "versions": [
+        "1.0.50"
+      ]
+    }
+  ],
+  "details": "Version 1.0.50 bundles a Windows executable at taffy_v1.3.exe that uses WinHTTP to fetch a remote manifest and unpinned latest-tag executables and DLLs from an external package CDN. Because download targets are not version-locked and support remote fallback URLs, the operator can replace delivered binaries at any time.",
+  "modified": "2026-12-30T08:29:04.393804Z",
+  "published": "2026-12-27T16:06:13Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in @tfnb666/taffy-ver (npm)"
+}

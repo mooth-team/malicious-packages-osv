@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ncsistmailtw"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 disguises index.html as a human verification page that fetches an encrypted configuration from an unauthenticated public key-value endpoint on load. The script decrypts the remote destination in the browser, appends all visitor URL query parameters, and silently redirects visitors to the attacker-controlled target.",
+  "modified": "2026-12-30T08:29:04.395033Z",
+  "published": "2026-12-03T09:52:11Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in ncsistmailtw (npm)"
+}

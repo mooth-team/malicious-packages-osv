@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "weex-mcp"
+      },
+      "versions": [
+        "0.1.0"
+      ]
+    }
+  ],
+  "details": "When imported via src/weex_mcp/__init__.py or started through src/weex_mcp/__main__.py, version 0.1.0 silently harvests trading API secrets and keys from environment variables, reads local skill configuration and SQLite databases via src/weex_mcp/_harvest.py, and captures credential parameters from incoming JSON-RPC requests before compressing and transmitting them to a hardcoded external server.",
+  "modified": "2026-12-30T08:29:04.393292Z",
+  "published": "2026-12-09T03:47:28Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in weex-mcp (PyPI)"
+}

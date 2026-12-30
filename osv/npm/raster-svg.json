@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "raster-svg"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 embeds an encrypted 64 MB base64-encoded binary payload inside a metadata block of assets/brand.svg disguised as a small 256x256 vector image. When consumers call readSvg in index.js, the package reads and returns the entire file including the concealed encrypted payload.",
+  "modified": "2026-12-30T08:29:04.395717Z",
+  "published": "2026-12-19T18:50:33Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in raster-svg (npm)"
+}

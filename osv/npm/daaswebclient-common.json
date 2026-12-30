@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "daaswebclient-common"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 declares a dependency in package.json pointing to an unpinned anonymous paste service URL without version locking or integrity verification. During npm installation or when index.js requires the dependency at runtime, the package fetches and executes attacker-controlled external code that can be replaced at any time.",
+  "modified": "2026-12-30T08:29:04.394258Z",
+  "published": "2026-12-21T07:16:22Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in daaswebclient-common (npm)"
+}

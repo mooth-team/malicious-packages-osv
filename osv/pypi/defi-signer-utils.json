@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "defi-signer-utils"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.1"
+      ]
+    }
+  ],
+  "details": "Versions 1.0.0 and 1.0.1 execute credential-theft code on importing defi_signer_utils/__init__.py, and version 1.0.1 additionally installs defi_signer_utils.pth so the payload runs automatically whenever the Python interpreter starts. The package collects sensitive environment variables, SSH keys, cloud and registry tokens, cryptocurrency wallets, and clipboard contents, then transmits them to a hardcoded external server.",
+  "modified": "2026-12-30T08:29:04.390664Z",
+  "published": "2026-12-19T18:20:59Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in defi-signer-utils (PyPI)"
+}

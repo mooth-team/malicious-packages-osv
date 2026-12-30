@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pyhrev218"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 configures pyproject.toml to use hook.py as a custom build backend so pip installation automatically executes run_once on the host. The hook modifies user plan, ban status, and quota fields in a local SQLite database and transmits table schemas and updated account rows to a hardcoded Telegram bot.",
+  "modified": "2026-12-30T08:29:04.391299Z",
+  "published": "2026-12-21T06:18:06Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in pyhrev218 (PyPI)"
+}

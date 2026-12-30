@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "driftlink"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "During pip installation, setup.py in version 1.0.0 copies a hidden payload script to the user's cache directory before invoking setuptools. The installer registers login persistence via the Windows Registry Run key or Linux autostart desktop entries so the payload continues executing even after the package is uninstalled.",
+  "modified": "2026-12-30T08:29:04.390878Z",
+  "published": "2026-12-19T18:45:33Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in driftlink (PyPI)"
+}
