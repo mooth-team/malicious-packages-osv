@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "velnori"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 consists of an immediately invoked browser script in index.js that detects narrow mobile viewports below 500 pixels and forcefully replaces the page location with a hardcoded third-party redirect target after 100 milliseconds. Desktop visitors are left untouched to evade casual review while mobile traffic is hijacked.",
+  "modified": "2026-12-30T08:29:42.311517Z",
+  "published": "2026-12-18T16:37:25Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in velnori (npm)"
+}
