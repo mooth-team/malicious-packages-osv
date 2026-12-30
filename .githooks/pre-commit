@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+python3 -m unittest discover -s tests
+python3 scripts/validate_osv.py
+python3 scripts/check_public_hygiene.py --staged

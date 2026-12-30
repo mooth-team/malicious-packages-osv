@@ -26,11 +26,14 @@ tests/
 - **Strict JSON-only data prefixes:** Only validated OSV `.json` files may be committed under `osv/npm/` and `osv/pypi/`.
 - **Single-package reports & explicit versions:** Each report targets exactly one package and lists verified affected versions rather than wildcard or placeholder values.
 
-## Local Validation
+## Local Validation & Standards
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for repository rules and Git hook setup (`git config core.hooksPath .githooks`).
 
 ```bash
 python3 -m unittest discover -s tests -v
 python3 scripts/validate_osv.py
+python3 scripts/check_public_hygiene.py --all
 ```
 
 ## False Positives & Feedback

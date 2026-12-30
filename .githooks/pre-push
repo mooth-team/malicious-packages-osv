@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+EXPECTED_AUTHOR="$(git config --get osv.expectedAuthor || true)"
+ZERO_SHA="0000000000000000000000000000000000000000"
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    if [ "$local_sha" = "$ZERO_SHA" ]; then
+      echo "ERROR: Deleting remote branch main is forbidden." >&2
+      exit 1
+    fi
+    if [ "$remote_sha" != "$ZERO_SHA" ] && ! git merge-base --is-ancestor "$remote_sha" "$local_sha"; then
+      echo "ERROR: Non-fast-forward (force) push to main is forbidden to protect OSSF ingestion cursors." >&2
+      exit 1
+    fi
+  fi
+
+  if [ -n "$EXPECTED_AUTHOR" ] && [ "$local_sha" != "$ZERO_SHA" ]; then
+    if [ "$remote_sha" = "$ZERO_SHA" ]; then
+      RANGE="$local_sha"
+    else
+      RANGE="${remote_sha}..${local_sha}"
+    fi
+    while read -r author; do
+      if [ -n "$author" ] && [ "$author" != "$EXPECTED_AUTHOR" ]; then
+        echo "ERROR: Commit author '$author' does not match configured osv.expectedAuthor '$EXPECTED_AUTHOR'." >&2
+        exit 1
+      fi
+    done < <(git log --format='%an' "$RANGE")
+  fi
+done
+
+python3 -m unittest discover -s tests
+python3 scripts/validate_osv.py
+python3 scripts/check_public_hygiene.py --all
