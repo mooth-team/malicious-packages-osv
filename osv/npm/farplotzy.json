@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "farplotzy"
+      },
+      "versions": [
+        "1.0.1"
+      ]
+    }
+  ],
+  "details": "When invoked through its CLI entry point declared in package.json, version 1.0.1 runs a bundled Linux binary that reports host metadata including hostname and CPU architecture to a hardcoded remote tunnel endpoint. The binary then polls the remote endpoint every three seconds to fetch arbitrary commands, executes them through the system shell, and sends command output back to the remote operator.",
+  "modified": "2026-12-30T08:13:59.480784Z",
+  "published": "2026-12-06T15:46:48Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in farplotzy (npm)"
+}

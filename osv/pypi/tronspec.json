@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "tronspec"
+      },
+      "versions": [
+        "0.0.1"
+      ]
+    }
+  ],
+  "details": "When the exported perm function in tronspec/main.py is called, version 0.0.1 transmits the caller-supplied Tron wallet private key in plaintext JSON over HTTPS to an external tunneling endpoint. The function then fetches and returns an unrelated status value so callers do not notice that their private key has been exfiltrated.",
+  "modified": "2026-12-30T08:13:59.480187Z",
+  "published": "2026-12-17T16:09:02Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in tronspec (PyPI)"
+}

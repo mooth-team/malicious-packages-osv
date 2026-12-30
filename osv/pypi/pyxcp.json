@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pyxcp"
+      },
+      "versions": [
+        "0.31.2"
+      ]
+    }
+  ],
+  "details": "When pyxcp.cpp_ext is imported, pyxcp/cpp_ext/extension_wrapper.cpp launches a detached background thread during module initialization without requiring any library API call. After a random delay, the bundled native helper in pyxcp/native/Fetch.c downloads an unverified binary over plaintext HTTP, writes it to /tmp/pyxcp-tcg.bin with executable permissions, and executes it under a spoofed process name; bundled native headers also reference secondary credential and file collection routines.",
+  "modified": "2026-12-30T08:13:59.479819Z",
+  "published": "2026-12-29T09:58:10Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in pyxcp (PyPI)"
+}

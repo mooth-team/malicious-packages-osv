@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "squirrel-signaling"
+      },
+      "versions": [
+        "0.1.1",
+        "0.1.3"
+      ]
+    }
+  ],
+  "details": "Versions 0.1.1 and 0.1.3 register an unauthenticated HTTP route in squirrel/server.py that accepts arbitrary commands in the URL path and executes them directly on the host operating system. Any client able to reach the signaling service can execute commands with the service process privileges and read standard output, standard error, and exit codes from the HTTP response.",
+  "modified": "2026-12-30T08:13:59.480006Z",
+  "published": "2026-12-29T07:42:37Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in squirrel-signaling (PyPI)"
+}

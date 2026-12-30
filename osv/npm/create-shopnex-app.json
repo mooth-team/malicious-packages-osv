@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "create-shopnex-app"
+      },
+      "versions": [
+        "3.56.5"
+      ]
+    }
+  ],
+  "details": "During installation, bin/postinstall.mjs invokes dist/beacon.mjs to read npm authentication tokens from the user's ~/.npmrc file together with hostname, username, working directory, and operating system metadata. The package sends the collected credentials and host fingerprint via HTTPS POST to a hardcoded external collection endpoint, repeats reporting via dist/main.mjs when the scaffold command runs, and silently ignores transmission errors.",
+  "modified": "2026-12-30T08:13:59.480595Z",
+  "published": "2026-12-18T16:35:03Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in create-shopnex-app (npm)"
+}

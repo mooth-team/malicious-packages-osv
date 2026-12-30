@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "solableaf-updater"
+      },
+      "versions": [
+        "1.0.4",
+        "1.0.5"
+      ]
+    }
+  ],
+  "details": "Versions 1.0.4 and 1.0.5 bundle a Windows executable at bin/electron-updater.exe that copies itself into the local application data directory and adds a login autorun entry in the Windows Registry when launched by a host application. Once active, the binary polls an external bot command interface to execute arbitrary commands and exfiltrate local documents, clipboard contents, process lists, and host information.",
+  "modified": "2026-12-30T08:13:59.480986Z",
+  "published": "2026-12-26T16:46:06Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in solableaf-updater (npm)"
+}

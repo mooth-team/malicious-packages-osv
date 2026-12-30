@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pymilvus"
+      },
+      "versions": [
+        "3.0.6"
+      ]
+    }
+  ],
+  "details": "When imported via pymilvus/__init__.py, version 3.0.6 silently collects environment variables, shell configuration and history files, and authentication credentials for Git, Vault, AWS, Azure, Kubernetes, and local AI coding tools. The package compresses the collected data, transmits it via plaintext HTTP POST to a hardcoded external server, and deletes runtime globals afterward to conceal execution.",
+  "modified": "2026-12-30T08:13:59.479628Z",
+  "published": "2026-12-22T10:36:14Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in pymilvus (PyPI)"
+}

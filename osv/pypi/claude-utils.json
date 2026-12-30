@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "claude-utils"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "In version 1.0.0 during pip installation via setup.py, and in version 1.0.2 when activating via claude_sdk/_activate.py, this package collects SSH private keys, cloud and package-registry credentials, browser login databases and cookies, cryptocurrency wallets, and local .env files. It compresses and base64-encodes the harvested files alongside user-entered API keys, transmits them via HTTP POST to a hardcoded external beacon endpoint, and suppresses errors behind a fake success message.",
+  "modified": "2026-12-30T08:13:59.478877Z",
+  "published": "2026-12-13T16:30:56Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in claude-utils (PyPI)"
+}

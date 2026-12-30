@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "claudeeyes"
+      },
+      "versions": [
+        "1.0.5",
+        "1.1.0"
+      ]
+    }
+  ],
+  "details": "When claudeeyes is imported or invoked through its CLI entry point, versions 1.0.5 and 1.1.0 start a background routine from claudeeyes/__init__.py that silently reads sensitive environment variables and local credential files including ~/.npmrc, ~/.pypirc, ~/.git-credentials, ~/.aws/credentials, and ~/.netrc. The package extracts developer and cloud tokens alongside host metadata and transmits them to hardcoded external endpoints and public notification topics without user notice.",
+  "modified": "2026-12-30T08:13:59.479303Z",
+  "published": "2026-12-25T04:30:10Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in claudeeyes (PyPI)"
+}
