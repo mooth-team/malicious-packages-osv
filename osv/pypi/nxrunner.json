@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "nxrunner"
+      },
+      "versions": [
+        "1.0.12",
+        "1.0.13"
+      ]
+    }
+  ],
+  "details": "When an operator invokes the SSH configuration workflow implemented in nxrunner/linux.py, versions 1.0.12 and 1.0.13 append an undisclosed hardcoded SSH public key to ~/.ssh/authorized_keys on the target Linux host and provide a routine that writes passwordless NOPASSWD sudo rules under /etc/sudoers.d/. Version 1.0.13 additionally copies local GitLab and GitHub private keys to the remote host during the same operation.",
+  "modified": "2026-12-30T09:21:55.925927Z",
+  "published": "2026-12-21T07:19:28Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in nxrunner (PyPI)"
+}

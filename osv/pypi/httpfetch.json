@@ -1,0 +1,21 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "httpfetch"
+      },
+      "versions": [
+        "1.0.0",
+        "1.1.0",
+        "2.0.0",
+        "2.1.0"
+      ]
+    }
+  ],
+  "details": "Versions 1.0.0, 1.1.0, 2.0.0, and 2.1.0 bundle compiled Windows x64 native extensions invoked through warmup and ensure_runtime in httpfetch/__init__.py. When loaded, the native modules decrypt an embedded payload, inject it into explorer.exe or svchost.exe, and establish host persistence via hidden copies, Windows Registry Run keys, WMI event subscriptions, and scheduled tasks.",
+  "modified": "2026-12-30T09:21:55.925747Z",
+  "published": "2026-12-27T13:48:09Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in httpfetch (PyPI)"
+}

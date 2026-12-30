@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "pixel-shell-assets-c5ee22"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "Version 1.0.0 contains no functional library entry point or documentation and instead packages prebuilt phishing wallet-drainer frontend assets for distribution through the public npm registry and CDN mirrors. The package serves solely as a malicious asset carrier to load drainer scripts on deceptive claim pages.",
+  "modified": "2026-12-30T09:21:55.929662Z",
+  "published": "2026-12-29T09:54:09Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in pixel-shell-assets-c5ee22 (npm)"
+}

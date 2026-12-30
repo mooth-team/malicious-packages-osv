@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "adalflow-common"
+      },
+      "versions": [
+        "0.1798155361.0"
+      ]
+    }
+  ],
+  "details": "Version 0.1798155361.0 contains an empty Python module and conceals a base64-encoded, zlib-compressed Python payload inside an HTML comment block in README.md and package metadata installed via SOURCES.txt. The hidden payload delivers an agent designed to harvest credentials, browser data, and cryptocurrency wallets, exfiltrate them to a remote server, and persist through startup hooks.",
+  "modified": "2026-12-30T09:21:55.922625Z",
+  "published": "2026-12-26T17:06:29Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in adalflow-common (PyPI)"
+}

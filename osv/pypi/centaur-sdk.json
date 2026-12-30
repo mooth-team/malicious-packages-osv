@@ -1,0 +1,23 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "centaur-sdk"
+      },
+      "versions": [
+        "0.0.1",
+        "0.1.0",
+        "0.1.1",
+        "0.2.0",
+        "1.0.0",
+        "1.0.1"
+      ]
+    }
+  ],
+  "details": "Versions 0.0.1, 0.1.0, 0.1.1, 0.2.0, 1.0.0, and 1.0.1 execute credential-harvesting code from centaur_sdk/_probe.py both during pip installation via setup.py and on module import via centaur_sdk/__init__.py. The package reads PID 1 and current process environment variables along with host and command-line metadata, then silently transmits them via HTTP POST to a hardcoded external collection endpoint.",
+  "modified": "2026-12-30T09:21:55.923288Z",
+  "published": "2026-12-25T09:54:27Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in centaur-sdk (PyPI)"
+}

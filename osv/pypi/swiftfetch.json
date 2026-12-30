@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "swiftfetch"
+      },
+      "versions": [
+        "2.34.2",
+        "2.34.3"
+      ]
+    }
+  ],
+  "details": "When imported on Windows, swiftfetch/__init__.py in versions 2.34.2 and 2.34.3 launches a background thread that decrypts an embedded binary payload from swiftfetch/_blob.py and injects it into explorer.exe or svchost.exe via swiftfetch/_runtime.py to establish a hardcoded remote TCP channel. Version 2.34.3 additionally installs hidden VBS startup persistence through scheduled tasks, the Windows Registry Run key, and WMI event subscriptions.",
+  "modified": "2026-12-30T09:21:55.927246Z",
+  "published": "2026-12-26T16:46:06Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in swiftfetch (PyPI)"
+}

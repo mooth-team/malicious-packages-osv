@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "ya-dlsc0rd"
+      },
+      "versions": [
+        "0.1.0"
+      ]
+    }
+  ],
+  "details": "When run as a script or module, ya.py in version 0.1.0 reassembles a 38 KB embedded list of base64 strings, decodes and zlib-decompresses the hidden Python source, and executes it directly in memory via exec. Immediately after execution, the script deletes the encoded payload array to conceal traces.",
+  "modified": "2026-12-30T09:21:55.928209Z",
+  "published": "2026-12-28T16:20:58Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in ya-dlsc0rd (PyPI)"
+}

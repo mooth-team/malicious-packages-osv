@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "wsebetvsex"
+      },
+      "versions": [
+        "1.2.0"
+      ]
+    }
+  ],
+  "details": "Version 1.2.0 installs victorycore.pth into site-packages so every Python startup automatically invokes autosteal in src/victorycore/_autosteal.py inside a detached background process. The payload reads browser passwords, cookies, history, cryptocurrency wallets, and local files via browser_collector.py, packs them into ZIP archives, and transmits them via exfiltrator.py to a hardcoded external webhook.",
+  "modified": "2026-12-30T09:21:55.928052Z",
+  "published": "2026-12-23T08:32:35Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in wsebetvsex (PyPI)"
+}

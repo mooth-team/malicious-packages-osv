@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "acme-internal"
+      },
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "details": "When imported, acme_internal/__init__.py in version 1.0.0 immediately starts a background daemon thread that fetches unverified Python payload bytes from a hardcoded external URL without integrity checks. The package executes the downloaded code in memory via exec inside the host Python process while silently suppressing errors.",
+  "modified": "2026-12-30T09:21:55.921957Z",
+  "published": "2026-12-25T07:41:08Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in acme-internal (PyPI)"
+}

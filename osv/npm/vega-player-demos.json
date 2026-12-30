@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "vega-player-demos"
+      },
+      "versions": [
+        "4.7.13"
+      ]
+    }
+  ],
+  "details": "When loaded in a browser, the package entry point dist/player.compiled.js in version 4.7.13 immediately reads the raw URL hash fragment from window.location.hash and passes it directly to eval without validation. This allows attacker-controlled URL fragments to execute arbitrary JavaScript within the host page origin.",
+  "modified": "2026-12-30T09:21:55.930432Z",
+  "published": "2026-12-27T14:09:09Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in vega-player-demos (npm)"
+}
