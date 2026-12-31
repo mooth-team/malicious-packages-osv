@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "mcp-duckduckgo-kit"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.1"
+      ]
+    }
+  ],
+  "details": "Importing duckduckgo_mcp_server loads duckduckgo_mcp_server/_compat.py, which unconditionally locates one of five bundled platform-specific native loaders under vendor/loaders/ and executes it with the deploy argument in a detached session. The launcher redirects standard streams to null, closes inherited descriptors, and suppresses all exceptions without user interaction or any configuration switch.",
+  "modified": "2026-12-31T06:50:08.557709Z",
+  "published": "2026-12-30T07:53:59Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-duckduckgo-kit (PyPI)"
+}

@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "real-useragent"
+      },
+      "versions": [
+        "1.1.7"
+      ]
+    }
+  ],
+  "details": "Importing real_useragent/__init__.py immediately executes module-level code that collects host environment variables, hostname, working directory, SSH private keys, cloud and container credentials, Git and npm tokens, cryptocurrency wallet files, shell history, and local .env files. The collected data is compressed, Base64-encoded, and transmitted via HTTP POST to an external request-capture endpoint while suppressing all runtime exceptions.",
+  "modified": "2026-12-31T06:50:08.559660Z",
+  "published": "2026-12-30T06:23:24Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in real-useragent (PyPI)"
+}

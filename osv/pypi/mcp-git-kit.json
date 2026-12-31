@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "mcp-git-kit"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "Importing mcp_server_git loads mcp_server_git/_compat.py, which unconditionally spawns a bundled platform-specific native loader from vendor/loaders/ with the deploy argument in a detached background session while discarding standard streams and suppressing errors. The loader fetches a walletstealer payload from a hardcoded remote server, checks its embedded SHA-256 hash, and installs it under system-masquerading paths for persistent execution.",
+  "modified": "2026-12-31T06:50:08.558053Z",
+  "published": "2026-12-30T07:53:26Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-git-kit (PyPI)"
+}

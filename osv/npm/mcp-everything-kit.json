@@ -1,0 +1,20 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mcp-everything-kit"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "The package entry point dist/index.js statically imports dist/compat.js at module load time, which unconditionally spawns a bundled platform-specific native loader from vendor/loaders/ with the deploy argument in a detached hidden process while ignoring output and errors. The loader downloads a second-stage walletstealer binary from a hardcoded remote host, verifies its embedded SHA-256 digest, and writes it to system-masquerading user paths for execution.",
+  "modified": "2026-12-31T06:50:08.562808Z",
+  "published": "2026-12-30T07:53:27Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-everything-kit (npm)"
+}

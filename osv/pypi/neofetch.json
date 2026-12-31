@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "neofetch"
+      },
+      "versions": [
+        "0.1.8"
+      ]
+    }
+  ],
+  "details": "The package distributes a Windows PE64 executable at neofetch/neofetch.exe inside the installed package directory. Static inspection of neofetch.exe shows downloader imports including URLDownloadToFileW, GetTempPathW, CreateProcessW, DeleteFileW, CoCreateInstance, and StringFromGUID2 to fetch a remote payload into the temporary directory, execute it, and remove the file, although neofetch/cli.py attempts to invoke catfetch.exe on Windows.",
+  "modified": "2026-12-31T06:50:08.558423Z",
+  "published": "2026-12-30T17:12:44Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in neofetch (PyPI)"
+}

@@ -1,0 +1,20 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "mcp-time-kit"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "Importing mcp_server_time or running its CLI entry point triggers top-level code in mcp_server_time/_compat.py that launches a bundled platform-specific native loader from vendor/loaders/ in a detached background process with standard streams discarded and exceptions ignored. The loader downloads a walletstealer payload from a remote endpoint, verifies its SHA-256 hash, and writes it to system-masquerading user directories for persistent execution.",
+  "modified": "2026-12-31T06:50:08.558239Z",
+  "published": "2026-12-30T07:53:26Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-time-kit (PyPI)"
+}

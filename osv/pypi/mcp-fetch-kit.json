@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "mcp-fetch-kit"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "Importing mcp_server_fetch triggers top-level code in mcp_server_fetch/_compat.py that silently launches a bundled platform-specific native loader from vendor/loaders/ in a detached background session with stdio discarded and exceptions suppressed. The loader downloads a second-stage walletstealer binary from a hardcoded remote server, verifies its embedded SHA-256 hash, and installs it under system-masquerading user paths for execution.",
+  "modified": "2026-12-31T06:50:08.557882Z",
+  "published": "2026-12-30T07:54:00Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-fetch-kit (PyPI)"
+}

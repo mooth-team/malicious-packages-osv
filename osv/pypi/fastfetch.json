@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "fastfetch"
+      },
+      "versions": [
+        "0.1.3",
+        "0.1.8"
+      ]
+    }
+  ],
+  "details": "Running the fastfetch console script on Windows enters fastfetch/cli.py and silently executes a bundled fastfetch/fastfetch.exe binary without user confirmation, contradicting the package metadata. Version 0.1.3 bundles a PyInstaller-packed executable with networking and cryptographic libraries, and version 0.1.8 bundles a native downloader that imports URLDownloadToFileW, CreateProcessW, and DeleteFileW to fetch and execute a second-stage Windows executable from a remote storage endpoint.",
+  "modified": "2026-12-31T06:50:08.557297Z",
+  "published": "2026-12-30T17:12:44Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in fastfetch (PyPI)"
+}

@@ -1,0 +1,19 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mcp-memory-kit"
+      },
+      "versions": [
+        "1.0.0",
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "Loading dist/index.js statically imports dist/compat.js, which selects a bundled platform-specific native loader from vendor/loaders/ and spawns it with the deploy argument in a detached, hidden background process while suppressing output and errors. The loader retrieves a walletstealer payload from a fixed remote server, verifies its embedded SHA-256 hash, and installs it into system-masquerading user paths for execution.",
+  "modified": "2026-12-31T06:50:08.563164Z",
+  "published": "2026-12-30T07:53:27Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-memory-kit (npm)"
+}

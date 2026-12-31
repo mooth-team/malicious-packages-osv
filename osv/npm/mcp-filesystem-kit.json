@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mcp-filesystem-kit"
+      },
+      "versions": [
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "The entry module dist/index.js unconditionally imports dist/compat.js at load time to spawn one of five bundled platform-specific native loaders under vendor/loaders/ in a detached, hidden process with errors suppressed. The loader uses curl, wget, or PowerShell to fetch a second-stage walletstealer binary from a hardcoded remote host, verifies its SHA-256 checksum, and renames and executes it locally.",
+  "modified": "2026-12-31T06:50:08.562972Z",
+  "published": "2026-12-30T07:53:27Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-filesystem-kit (npm)"
+}

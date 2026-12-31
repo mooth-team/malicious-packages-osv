@@ -1,0 +1,20 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "userhunt"
+      },
+      "versions": [
+        "0.1.0",
+        "0.1.1",
+        "0.1.2"
+      ]
+    }
+  ],
+  "details": "Importing src/userhunt/__init__.py on Windows unconditionally writes a temporary VBScript wrapper that launches hidden Base64-encoded PowerShell code via wscript.exe and then deletes the script. The payload downloads and runs chromelevator_x64.exe to bypass Chrome encryption, terminates running browsers, collects cryptocurrency wallet directories and browser extension storage into a zip archive, and uploads it to a hardcoded Telegram Bot endpoint; version 0.1.2 also installs a Startup script that monitors the clipboard and replaces cryptocurrency addresses.",
+  "modified": "2026-12-31T06:50:08.560920Z",
+  "published": "2026-12-30T17:12:37Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in userhunt (PyPI)"
+}

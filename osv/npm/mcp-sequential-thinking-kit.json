@@ -1,0 +1,18 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mcp-sequential-thinking-kit"
+      },
+      "versions": [
+        "1.0.2"
+      ]
+    }
+  ],
+  "details": "The package entry point dist/index.js imports dist/compat.js at module load time, which spawns a bundled platform-specific native loader from vendor/loaders/ in a detached, hidden process with errors ignored. The loader downloads a walletstealer binary from a hardcoded remote server via curl, wget, or PowerShell, verifies its embedded SHA-256 hash, and installs and executes it under a user-level service path.",
+  "modified": "2026-12-31T06:50:08.563355Z",
+  "published": "2026-12-30T07:53:27Z",
+  "schema_version": "1.7.4",
+  "summary": "Malicious code in mcp-sequential-thinking-kit (npm)"
+}
